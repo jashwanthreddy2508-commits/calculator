@@ -1,0 +1,13 @@
+body{
+background-color: bisque;
+}
+form{
+    background-color: white;
+}
+h3{
+    color: red;
+}
+.btn{
+    background-color:grey;
+    border-radius: 50%;
+}

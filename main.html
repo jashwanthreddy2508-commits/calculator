@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <form>
+        <fieldset>
+            <legend>Basic Calculator</legend>
+
+            <label for="num1">Enter Number1:</label>
+            <input id="num1" placeholder="Enter Number" type="number">
+            <br><br>
+
+            <label for="num2">Enter Number2:</label>
+            <input id="num2" placeholder="Enter Number" type="number">
+            <br><br>
+
+            <button class="btn" type="button" onclick="add()">+</button>
+            <button class="btn" type="button" onclick="sub()">-</button>
+            <button class="btn" type="button" onclick="multi()">*</button>
+            <button class="btn" type="button" onclick="div()">/</button>
+            <button class="btn" type="button" onclick="sqrt()">sqrt</button>
+             <button class="btn" type="button" onclick="power()">power</button>
+
+            <h3 id="result">Result:</h3>
+        </fieldset>
+    </form>
+
+    <script src="script.js"></script>
+</body>
+</html>
